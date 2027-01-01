@@ -10,7 +10,7 @@
     "migrate": "wrangler d1 migrations apply licensing --remote"
   },
   "devDependencies": {
-    "@cloudflare/vitest-pool-workers": "^0.18.4",
+    "@cloudflare/vitest-pool-workers": "^0.23.0",
     "@cloudflare/workers-types": "^5.20260708.1",
     "typescript": "^5.8.0",
     "vitest": "^4.1.0",
